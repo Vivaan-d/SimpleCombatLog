@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "simplecombatlog",
+	"version": "${version}",
+	"name": "Simple Combat Log",
+	"description": "A simple combat log mod",
+	"authors": [
+		"precizixn aka Vivaan D"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/simplecombatlog/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.dvivaan.combatlog.CombatLogMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
